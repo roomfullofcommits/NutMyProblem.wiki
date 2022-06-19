@@ -1,1 +1,18 @@
-Hier kommt die Documentation hin ü
+**Hallo!**
+
+Das hier ist die Documentation für Nut My Problem, ein Projekt einiger Studenten der Mediadesign Hochschule.
+Nut My Problem ist ein 2D-Plattformer mit Puzzle-Elementen. Im Spiel kann der Spieler die Fähigkeiten seiner Gegner übernehmen, um weiterzukommen.
+
+**Hi there!**
+
+This is the documentation for Nut My Problem, a project run by a few students at Mediadesign Hochschule in Germany.
+Nut My Problem is a nut-themed 2D-Platformer with puzzle elements. In the game the player can use the abilities of the enemies to progress.
+
+
+**Inhalt**
+Jira Guide
+Github Guide
+Naming Conventions
+Tech Documentation
+  Scriptbeschreibungen (Was macht dieser Script da?)
+  
