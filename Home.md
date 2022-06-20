@@ -13,7 +13,7 @@ Nut My Problem is a nut-themed 2D-Platformer with puzzle elements. In the game t
 
 # **Inhalt**
 
-* Jira Guide
+* [Jira Guide](https://github.com/BauaMomo/NutMyProblem/wiki/Jira-Guide)
 * Github Guide
 * Naming Conventions
 * Tech Documentation
