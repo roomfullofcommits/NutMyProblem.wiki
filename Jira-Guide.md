@@ -1,4 +1,3 @@
-# Jira Guide
 In Jira organisieren wir unsere Aufgaben. 
 
 ## Aufgabentypen
