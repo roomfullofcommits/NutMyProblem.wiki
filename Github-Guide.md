@@ -35,11 +35,7 @@ Ist alles ausgefüllt, kann durch Klick auf `Commit to [Branch Name]` der Commit
 
 ![image](https://user-images.githubusercontent.com/99999855/174772373-b42b440f-cb4b-4925-959c-4fe4e2bce1af.png)
 
+## Pull Requests
 
-
-
-
-
-
-
-
+Wenn eine Aufgabe abgeschlosssen ist, muss eine Pull Request gestellt werden. Eine Pull Request ist eine Anfrage, dass der Branch mit dem Main Branch gemerged wird. Dadurch werden die Commits aus diesem Branch in den Main Branch übernommen, sodass neue Branches auch auf dem neuesten Stand sind.  
+Der Tech Lead überprüft dann, ob alles richtig funktioniert und löst eventuelle Konflikte.
