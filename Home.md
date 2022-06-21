@@ -15,7 +15,7 @@ Nut My Problem is a nut-themed 2D-Platformer with puzzle elements. In the game t
 
 * [Jira Guide](https://github.com/BauaMomo/NutMyProblem/wiki/Jira-Guide)
 * [Github Guide](https://github.com/BauaMomo/NutMyProblem/wiki/Github-Guide)
-* [Benennung von Assets](https://github.com/BauaMomo/NutMyProblem/wiki/Benennung-in-der-Engine)
+* [Benennung von Assets](https://github.com/BauaMomo/NutMyProblem/wiki/Benennung-von-Assets)
 * Tech Documentation
   * Scriptbeschreibungen (Was macht dieser Script da?)
   
