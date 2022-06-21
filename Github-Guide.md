@@ -31,7 +31,8 @@ In der Beschreibung kann ausführlich dargestellt werden, was gemacht wurde, eve
 
 ![image](https://user-images.githubusercontent.com/99999855/174769266-7d871a7f-7c1d-4441-89ab-19dbf529c636.png)
 
-Ist alles ausgefüllt, kann durch Klick auf `Commit to [Branch Name]` der Commit bestätigt werden. Achtung: Zu diesem Zeitpunkt ist der Commit noch nicht online für die anderen Teammitglieder verfügbar und kann auch noch rückgängig gemacht werden. Erst durch Klicken auf `Push origin` werden die Änderungen online gespeichert.  
+Ist alles ausgefüllt, kann durch Klick auf `Commit to [Branch Name]` der Commit bestätigt werden. Achtung: Zu diesem Zeitpunkt ist der Commit noch nicht online für die anderen Teammitglieder verfügbar und kann auch noch rückgängig gemacht werden. Erst durch Klicken auf `Push origin` werden die Änderungen online gespeichert.
+
 ![image](https://user-images.githubusercontent.com/99999855/174772373-b42b440f-cb4b-4925-959c-4fe4e2bce1af.png)
 
 
