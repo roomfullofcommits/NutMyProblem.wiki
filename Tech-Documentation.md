@@ -27,6 +27,15 @@ Wird mit Einführen neuer Gegner überarbeitet und Namen werden geändert
 
 Hängt am GameObject WeaponCollider, kontrolliert dessen Collider. So können spontan Collider für Angriffe von Spieler, Gegner und Spielwelt erschaffen werden, die dem gewünschten Objekt Schaden zufügen. Dies geschieht mit switches in `OnTriggerEnter2D()`.
 
+## DamageHandler
+
+Kümmert sich um Schaden an Spieler oder Gegnern, der von anderen Scripts, wahrscheinlich ColliderScript, ausgelöst wird. Dies passiert mit `HandleDamage`.
+
+## WeaponDropManager
+
+Hängt am GameObject WeaponDrop. Kontrolliert das angezeigte Sprite und speichert den WeaponType. Dieser muss mit `SetType()` gesetzt werden.
+Der Drop soll von Gegnern, nachdem sie besiegt wurden, fallengelassen werden. Der Spieler hebt ihn auf und bekommt die Waffe des Gegners.
+
 ## CameraManager
 
 Verantwortlich für die Steuerung der Kamera, später wichtig für dynamische Kameraführung.
