@@ -1,4 +1,5 @@
 Das ist die Tech Documentation, eine kurze Erklärung und Beschreibung der verschiedenen Skripts im Projekt.
+Es werden noch Beschreibungen wichtiger Funktionen hinzugefügt.
 
 ## GameManager
 
